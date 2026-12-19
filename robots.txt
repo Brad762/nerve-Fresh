@@ -1,0 +1,8 @@
+# robots.txt for the Nerve Fresh review site
+# Replace YOUR-USERNAME and YOUR-REPO with your real GitHub details before you publish.
+# Example: https://jitesh.github.io/nerve-fresh/sitemap.xml
+
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-USERNAME.github.io/YOUR-REPO/sitemap.xml

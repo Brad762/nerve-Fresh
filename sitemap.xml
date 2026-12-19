@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap.xml for the Nerve Fresh review site.
+  Replace YOUR-USERNAME and YOUR-REPO with your real GitHub details before you publish.
+  Example: https://jitesh.github.io/nerve-fresh/
+  If you use a custom domain, use that domain instead, for example: https://your-domain.com/
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://YOUR-USERNAME.github.io/YOUR-REPO/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>1.0</priority>
+  </url>
+</urlset>
